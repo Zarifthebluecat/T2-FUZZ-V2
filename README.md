@@ -31,7 +31,7 @@
 **1. Clone the repository**
 ```bash
 git clone https://github.com/Zarifthebluecat/T2 FUZZ V2.git
-cd bomber-v2
+cd T2 FUZZ V2
 ```
 
 **2. Install dependencies**
