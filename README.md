@@ -30,7 +30,7 @@
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Quincunx33/bomber-v2.git
+git clone https://github.com/Zarifthebluecat/T2 FUZZ V2.git
 cd bomber-v2
 ```
 
