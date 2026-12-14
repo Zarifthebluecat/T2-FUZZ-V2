@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# ⚡ BOMBER V2
+# ⚡ T2-FUZZ-V2 ⚡
 
 ### A sleek, async Python command-line project
 
@@ -12,7 +12,7 @@
 
 **Simple setup · Interactive CLI · Async request layer**
 
-[Repository](https://github.com/Quincunx33/bomber-v2) · [Issues](https://github.com/Quincunx33/bomber-v2/issues)
+[Repository](https://github.com/Zarifthebluecat/T2-FUZZ-V2.git) · [Issues](https://github.com/Zarifthebluecat/T2-FUZZ-V2.git/issues)
 
 </div>
 
@@ -75,8 +75,9 @@ Use only with local mocks, sandbox services, or endpoints you are explicitly aut
 
 <div align="center">
 
-**BOMBER V2** · Version 3.00
+**T2-FUZZ-V2** · Version LAST EDITION.
 
 *Built for the terminal. Powered by Python.*
-
+*OWNED BY AL ZARIF*
+**SIGNING OUT......................................**
 </div>
