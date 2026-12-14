@@ -69,7 +69,7 @@ def require_login():
     while max_tries > 0:
         clear_screen()
         type_print(f"{RED}╔════════════════════════════════════════════════╗{RESET}", delay=0.004)
-        type_print(f"{RED}║{RESET} {YELLOW}     SHADOW GATE // RESTRICTED ACCESS NODE     {RESET}{RED}║{RESET}", delay=0.004)
+        type_print(f"{RED}║{RESET} {YELLOW}     SMART PAYLOAD GATE // RESTRICTED ACCESS NODE     {RESET}{RED}║{RESET}", delay=0.004)
         type_print(f"{RED}╚════════════════════════════════════════════════╝{RESET}", delay=0.004)
         print(f"{DIM}  NODE: 127.0.0.1:8443 | PROTOCOL: TLSv1.3-STEALTH{RESET}")
         print(f"{WHITE}[!] Unauthorized intrusion is logged & traced.{RESET}\n")
