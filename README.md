@@ -31,7 +31,7 @@
 **1. Clone the repository**
 ```bash
 git clone https://github.com/Zarifthebluecat/T2 FUZZ V2.git
-cd T2 FUZZ V2
+cd T2-FUZZ-V2
 ```
 
 **2. Install dependencies**
@@ -78,6 +78,11 @@ Use only with local mocks, sandbox services, or endpoints you are explicitly aut
 **T2-FUZZ-V2** · Version LAST EDITION.
 
 *Built for the terminal. Powered by Python.*
-*OWNED BY AL ZARIF*
+
+
+***OWNED BY AL ZARIF***
+
+
+
 **SIGNING OUT......................................**
 </div>
